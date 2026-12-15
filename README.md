@@ -2,6 +2,6 @@
 
 
 <div align="center">
-  <h1>Vincent’s Clan</h1>
+  <h1>Vincent Clan</h1>
   <p>A team of Vincent and his whale girl, maybe more later?</p>
 </div>
